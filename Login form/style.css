@@ -1,0 +1,225 @@
+body {
+    background-color: rgb(203, 177, 227);
+}
+
+div {
+    width: 800px;
+    margin: auto;
+    height: 524px;
+    background-color: azure;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+#main {
+    box-shadow: 0px 5px 10px rgb(23, 24, 26);
+}
+
+#parent {
+    position: absolute;
+    width: 300px;
+    height: 512px;
+    background-color: rgb(105, 24, 205);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 6px;
+}
+
+.c1 {
+    color: gray;
+    font-family: sans-serif;
+}
+
+#parent h5 {
+    margin-left: 25px;
+    margin-top: 30px;
+    font-family: sans-serif;
+    font-size: 10px;
+    color: bisque;
+}
+
+#parent h1 {
+    margin-left: 25px;
+    font-family: sans-serif;
+    color: azure;
+    font-size: 28px;
+    margin-top: 70px;
+}
+
+#parent p {
+    color: bisque;
+    margin-left: 25px;
+    font-family: sans-serif;
+    font-size: 12px;
+    line-height: 20px;
+    margin-top: -10px;
+}
+
+div #child {
+    position: sticky;
+    width: 250px;
+    height: 125px;
+    background-color: #2a1aba;
+    margin-top: 110px;
+}
+
+#child p {
+    padding-top: 15px;
+    margin-left: 15px;
+}
+
+img {
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    margin-top: 8px;
+    margin-right: 10px;
+
+}
+
+#child b {
+    font-family: sans-serif;
+    font-size: x-small;
+    color: beige;
+    padding-top: 10px;
+    top: -100px;
+}
+
+samp {
+    font-family: sans-serif;
+    color: azure;
+    font-size: xx-small;
+    margin-left: 4px;
+    margin-bottom: 2px;
+}
+
+section {
+    float: right;
+}
+
+#i1 {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 13px;
+}
+
+#i2 {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 13px;
+    margin-left: 130px;
+}
+
+#i3 {
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    outline: none;
+    margin-top: 5px;
+}
+
+#i4 {
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    outline: none;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+#i5 {
+    position: relative;
+    font-family: sans-serif;
+    color: gray;
+    font-size: 13px;
+
+}
+
+#i6 {
+    position: relative;
+    font-family: sans-serif;
+    color: gray;
+    font-size: 13px;
+    bottom: -50px;
+}
+
+#i7 {
+    position: absolute;
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 200px;
+    outline: none;
+    margin-top: 5px;
+}
+
+#i8 {
+    position: absolute;
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 200px;
+    outline: none;
+    margin-top: 55px
+}
+
+#i9 {
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 160px;
+    padding-left: 160px;
+    margin-top: 90px;
+    background-color: blue;
+    color: rgb(254, 254, 193);
+}
+
+#main span {
+    font-family: sans-serif;
+    font-size: 13px;
+    color: rgb(38, 38, 38);
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 85pX;
+    padding-left: 12px;
+    font-weight: bold;
+    margin-left: 190px;
+    position: absolute;
+    top: 275px;
+
+}
+
+h3 {
+    font-family: sans-serif;
+    font-size: 13px;
+    color: rgb(38, 38, 38);
+    border: 1px solid gainsboro;
+    border-radius: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-weight: bold;
+    width: 150px;
+    padding-left: 12px;
+}
+
+h3:hover {
+    color: rgb(105, 24, 205);
+    background-color: rgb(216, 202, 230);
+    border: 2px solid blueviolet;
+}
+
+#main span:hover {
+    color: rgb(105, 24, 205);
+    background-color: rgb(216, 202, 230);
+    border: 2px solid blueviolet;
+}
+
+
+
